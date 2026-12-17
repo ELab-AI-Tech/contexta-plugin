@@ -2,6 +2,14 @@
 
 Contexta keeps your company brain, agent skills and workflows current in every AI your team uses. Your admins set your company context, link the knowledge base that stays in your own SharePoint or Google Drive, and write the skills for the jobs your team repeats. This plugin brings them into Claude, so the work comes back the way your business does it.
 
+## Your first chat
+
+After connecting with your work email, ask Claude or ChatGPT:
+
+> Help me get started with Contexta. Show me one skill I can use and try it with sample notes.
+
+Check the organisation and space before sharing real work. If you see the wrong organisation, reconnect using the right account. You can start in chat without opening a dashboard or attaching a folder.
+
 ## What You Can Do
 
 - Find the skills your organization has and use the one that fits the task.

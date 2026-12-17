@@ -8,9 +8,13 @@ allowed-tools: mcp__plugin_contexta_contexta__contexta_capabilities, mcp__plugin
 
 Contexta holds the organization's own skills, company context and knowledge links. This skill finds the one that fits the user's task and applies it, so the work follows the organization's method instead of a generic one.
 
+## Get started in this chat
+
+For a first-use or getting-started request, call `contexta_capabilities`. Name the organisation and selected space. If either is wrong, stop and help the user select the right space or reconnect with the correct account. Follow `onboarding` when available. Otherwise offer one accessible work skill from the selected space. When asked for an example, load it with `contexta_get_skill` and use clearly fictional input in chat. If no work skill fits, offer an admin a draft in chat or help a member ask for access. Skip the setup and repair steps below during this introduction. No dashboard visit, file access, folder, installation changes or writes are required. For returning users with a task, go straight to the work.
+
 ## Step 1: Check the Connection
 
-The first time the user asks for Contexta work in a session, call `contexta_capabilities` with `open_folders` set to the folders currently open, and read the `health` block. State one line, using the response's top-level `name`: `Connected to Contexta for <name>. Using <health.active_space>. Saving to <health.write_destination>.` That line is how the user knows they're connected to the right organization. If they say it's the wrong one, tell them to reconnect Contexta with the right account.
+The first time the user asks for Contexta work in a session, call `contexta_capabilities` with `open_folders` set to the folders currently open, and read the `health` block. State one line, using the response's top-level `name`: `Connected to Contexta for <name>. Using <health.active_space>.` That line is how the user knows they're connected to the right organization. If they say it's the wrong one, tell them to reconnect Contexta with the right account.
 
 If `contexta_capabilities` isn't available in this chat, or fails twice, make no workspace changes and tell the user in one line:
 
@@ -18,7 +22,7 @@ If `contexta_capabilities` isn't available in this chat, or fails twice, make no
 
 Pass `space` (the active space slug) on later `contexta_get_org_config` and `contexta_get_skill` calls.
 
-Compare `health` with the local workspace. Make a repair only where the table says so, and tell the user what you changed:
+Only when an admin explicitly requests setup or repair and confirms the changes, compare `health` with the local workspace. Make a repair only where the table says so, and tell the user what you changed:
 
 | Actual state | Repair | Customer sees |
 |---|---|---|

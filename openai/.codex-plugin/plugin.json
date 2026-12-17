@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Contexta",
     "shortDescription": "Your company's way of working",
-    "longDescription": "Contexta gives ChatGPT your organization's own skills and conventions: how you name and file documents, the methods you use for briefs, proposals and reports, and the rules for each part of the business.\n\nAsk ChatGPT which skills your workspace has, how your company files a document, or to follow one of your skills. Admins and editors can also save new skills, update or archive them, and change workspace rules, and ChatGPT confirms before it makes a change.\n\nContexta is for teams with a Contexta workspace. Sign in with the email your organization uses for Contexta. Contexta only returns your own organization's skills and rules. Your documents stay in your own storage: Contexta returns methods and conventions, and ChatGPT applies them in the conversation.",
+    "longDescription": "Select Contexta in a chat, connect with your work email and ask for a sample. Check the workspace name before sharing your own notes. You can start here without a folder or dashboard.\n\nContexta gives ChatGPT your organization's own skills and conventions: how you name and file documents, the methods you use for briefs, proposals and reports, and the rules for each part of the business.\n\nAsk ChatGPT which skills your workspace has, how your company files a document, or to follow one of your skills. Admins and editors can also save new skills, update or archive them, and change workspace rules, and ChatGPT confirms before it makes a change.\n\nContexta is for teams with a Contexta workspace. Sign in with the email your organization uses for Contexta. Contexta only returns your own organization's skills and rules. Your documents stay in your own storage: Contexta returns methods and conventions, and ChatGPT applies them in the conversation.",
     "developerName": "Contexta",
     "category": "Productivity",
     "capabilities": [
@@ -30,7 +30,7 @@
     "privacyPolicyURL": "https://getcontexta.ai/privacy",
     "termsOfServiceURL": "https://getcontexta.ai/terms",
     "defaultPrompt": [
-      "What Contexta skills does my workspace have?",
+      "Help me get started with Contexta. Show me one skill I can use and try it with sample notes.",
       "How does my company name and file documents?",
       "Use our Contexta skill to draft a client brief."
     ],
