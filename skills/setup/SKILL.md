@@ -1,8 +1,12 @@
 ---
 name: setup
-description: Set up a Contexta workspace in the folder open in this chat. Checks the Contexta connection, fetches the setup steps from the Contexta server and follows them, confirming with the user before creating folders. Use when the user says "set up Contexta", "set up my knowledge base", "initialize my workspace" or "help me get started with Contexta".
+description: Set up a Contexta workspace in the folder open in this chat. Checks the Contexta connection, fetches the setup steps from the Contexta server and follows them, confirming with the user before creating folders. Use when the user says "set up Contexta", "set up my knowledge base" or "initialize my workspace".
 allowed-tools: Read, Write, Glob, Grep, mcp__plugin_contexta_contexta__contexta_capabilities, mcp__plugin_contexta_contexta__contexta_get_skill, mcp__plugin_contexta_contexta__contexta_get_org_config, mcp__plugin_contexta_contexta__contexta_update_org_config, mcp__plugin_contexta_contexta__contexta_setup, mcp__contexta__contexta_capabilities, mcp__contexta__contexta_get_skill, mcp__contexta__contexta_get_org_config, mcp__contexta__contexta_update_org_config, mcp__contexta__contexta_setup
 ---
+
+## Check the request first
+
+For a general introduction, call `contexta_capabilities` and follow `onboarding` in chat. Skip the setup steps below. Continue with workspace setup only when the user explicitly asks to configure a space, `your_access.can_finish_setup` is true and the user has confirmed the intended space. Ask before writing files or settings.
 
 ## Order of Steps
 
